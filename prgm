@@ -1,0 +1,307 @@
+PYTHON LAB PREPARATION
+FIRST YEAR B.TECH – COMPUTER SCIENCE AND ENGINEERING
+
+========================================
+PROGRAM 1: CALCULATOR
+========================================
+
+AIM:
+To write a Python program to perform basic arithmetic operations such as addition, subtraction, multiplication and division using a calculator.
+
+ALGORITHM:
+1. Start the program.
+2. Read two numbers from the user.
+3. Display the available arithmetic operations.
+4. Read the user's choice.
+5. Use if-elif-else statements to perform the selected operation.
+6. Display the result.
+7. If the choice is invalid, display an error message.
+8. Stop the program.
+
+PROGRAM:
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("1. Addition")
+print("2. Subtraction")
+print("3. Multiplication")
+print("4. Division")
+
+choice = int(input("Enter your choice: "))
+
+if choice == 1:
+    print("Result =", a + b)
+
+elif choice == 2:
+    print("Result =", a - b)
+
+elif choice == 3:
+    print("Result =", a * b)
+
+elif choice == 4:
+    if b != 0:
+        print("Result =", a / b)
+    else:
+        print("Division by zero is not possible")
+
+else:
+    print("Invalid choice")
+
+OUTPUT:
+
+Enter first number: 20
+Enter second number: 10
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+Enter your choice: 1
+Result = 30.0
+
+IMPORTANT CONCEPTS:
+input() - Gets input from the user.
+float() - Converts input into a decimal number.
+if - Checks a condition.
+elif - Checks another condition.
+else - Executes when no condition matches.
++ - Addition.
+- - Subtraction.
+* - Multiplication.
+/ - Division.
+
+========================================
+PROGRAM 2: LARGEST OF THREE NUMBERS USING FUNCTION
+========================================
+
+AIM:
+To write a Python program to find the largest of three numbers using a user-defined function.
+
+ALGORITHM:
+1. Start the program.
+2. Define a function named largest() with three parameters.
+3. Read three numbers from the user.
+4. Pass the three numbers as arguments to the function.
+5. Compare the numbers using conditional statements.
+6. Return the largest number.
+7. Display the largest number.
+8. Stop the program.
+
+PROGRAM:
+
+def largest(a, b, c):
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    else:
+        return c
+
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+z = int(input("Enter third number: "))
+
+result = largest(x, y, z)
+
+print("Largest number is:", result)
+
+OUTPUT:
+
+Enter first number: 10
+Enter second number: 25
+Enter third number: 15
+Largest number is: 25
+
+IMPORTANT CONCEPTS:
+def - Defines a function.
+largest() - User-defined function name.
+a, b, c - Parameters.
+x, y, z - Variables storing input values.
+return - Sends a value back from a function.
+and - Both conditions must be true.
+>= - Greater than or equal to.
+
+WHAT IS A FUNCTION?
+A function is a reusable block of code that performs a specific task.
+
+WHAT IS A USER-DEFINED FUNCTION?
+A function created by the programmer using the def keyword.
+
+========================================
+PROGRAM 3: FACTORIAL USING RECURSION
+========================================
+
+AIM:
+To write a Python program to find the factorial of a given number using recursion.
+
+ALGORITHM:
+1. Start the program.
+2. Read a number from the user.
+3. Define a recursive function named factorial().
+4. Check whether the number is 0 or 1.
+5. If true, return 1.
+6. Otherwise, return the number multiplied by factorial(n-1).
+7. If the input is negative, display an error message.
+8. Otherwise, display the factorial.
+9. Stop the program.
+
+PROGRAM:
+
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+num = int(input("Enter a number: "))
+
+if num < 0:
+    print("Factorial is not defined for negative numbers")
+else:
+    result = factorial(num)
+    print("Factorial is:", result)
+
+OUTPUT:
+
+Enter a number: 5
+Factorial is: 120
+
+IMPORTANT CONCEPTS:
+
+WHAT IS RECURSION?
+Recursion is a programming technique in which a function calls itself repeatedly until a stopping condition is reached.
+
+WHAT IS A BASE CONDITION?
+A base condition is the condition that stops recursive function calls.
+
+FACTORIAL FORMULA:
+
+n! = n × (n-1) × (n-2) × ... × 1
+
+Example:
+
+5! = 5 × 4 × 3 × 2 × 1
+5! = 120
+
+RECURSION WORKING:
+
+factorial(5)
+    5 * factorial(4)
+        4 * factorial(3)
+            3 * factorial(2)
+                2 * factorial(1)
+                    1
+
+RETURN VALUES:
+
+factorial(1) = 1
+factorial(2) = 2 × 1 = 2
+factorial(3) = 3 × 2 = 6
+factorial(4) = 4 × 6 = 24
+factorial(5) = 5 × 24 = 120
+
+IMPORTANT LINE:
+
+return n * factorial(n - 1)
+
+This is the recursive call.
+
+========================================
+IMPORTANT PYTHON LAB VIVA QUESTIONS
+========================================
+
+1. What is Python?
+Python is a high-level, interpreted, general-purpose programming language.
+
+2. What is a variable?
+A variable is a name used to store a value.
+
+3. What is a function?
+A function is a reusable block of code that performs a specific task.
+
+4. What is a user-defined function?
+A function created by the programmer using the def keyword.
+
+5. What is recursion?
+Recursion is a technique in which a function calls itself.
+
+6. What is a base condition?
+A condition that stops recursive function calls.
+
+7. What is the factorial of zero?
+The factorial of zero is 1 (0! = 1).
+
+8. What is the purpose of return?
+It sends a value from a function back to the calling statement.
+
+9. What is the difference between / and //?
+/ performs normal division.
+// performs floor division.
+
+10. What happens when we divide a number by zero?
+It raises a ZeroDivisionError in Python.
+
+11. What is the purpose of input()?
+It is used to get input from the user.
+
+12. What is the purpose of print()?
+It displays output on the screen.
+
+13. What is the purpose of int()?
+It converts a value into an integer.
+
+14. What is the purpose of float()?
+It converts a value into a floating-point number.
+
+15. What is an argument?
+An argument is a value passed to a function when it is called.
+
+16. What is a parameter?
+A parameter is a variable listed in a function definition that receives an argument.
+
+17. What is the difference between = and ==?
+= is an assignment operator.
+== is a comparison operator.
+
+18. What is an if statement?
+It executes a block of code when a condition is true.
+
+19. What is an elif statement?
+It checks another condition when the previous if or elif condition is false.
+
+20. Why is recursion useful?
+It helps solve problems that can be divided into smaller versions of the same problem.
+
+========================================
+QUICK REVISION
+========================================
+
+PROGRAM 1: CALCULATOR
+Main concept: Conditional statements.
+Important keywords: if, elif, else.
+Remember: Arithmetic operators.
+
+PROGRAM 2: LARGEST OF THREE NUMBERS
+Main concept: Functions.
+Important keywords: def, return.
+Remember: Comparison operators and logical AND.
+
+PROGRAM 3: FACTORIAL
+Main concept: Recursion.
+Important keywords: def, return.
+Remember: Base condition and factorial(n-1).
+
+========================================
+LAB EXAM PREPARATION TIPS
+========================================
+
+1. Practise writing all three programs without looking at the notes.
+2. Understand the purpose of every line.
+3. Remember the syntax of if, elif and else.
+4. Understand how functions and return statements work.
+5. Remember that recursion means a function calling itself.
+6. Never forget the base condition in recursion.
+7. Practise different sample inputs and outputs.
+8. Be prepared to explain the program to the examiner.
+
+END OF PYTHON LAB NOTES.
